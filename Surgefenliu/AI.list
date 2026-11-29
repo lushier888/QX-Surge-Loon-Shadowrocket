@@ -1,11 +1,11 @@
-# Google-Gemini: 18
+# Google-Gemini: 20
 DOMAIN,bard.google.com
 DOMAIN,gemini.google.com
 DOMAIN,aistudio.google.com
 DOMAIN,ai.google.dev
 DOMAIN,notebooklm.google.com
 DOMAIN,notebooklm.google
-DOMAIN-SUFFIX, googleapis.com
+DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,generativeai.google
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,deepmind.com
