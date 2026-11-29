@@ -1,10 +1,11 @@
-TVB：9
+TVB：10
 DOMAIN-SUFFIX,tvbanywhere.com
 DOMAIN-SUFFIX,tvbanywherena.com
 DOMAIN-SUFFIX,tvbusa.com
 DOMAIN-SUFFIX,tvb.com
 DOMAIN-SUFFIX,mytvsuper.com
-DOMAIN-SUFFIX,apiv2.tvbaw.com
-DOMAIN-SUFFIX,img.tvbaw.com
+DOMAIN-SUFFIX,tvbaw.com
+DOMAIN-SUFFIX,brightcove.com
+DOMAIN-SUFFIX,cdn77.org
 DOMAIN-KEYWORD,tvbanywhere
 DOMAIN-KEYWORD,mytvsuper
