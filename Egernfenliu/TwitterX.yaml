@@ -1,0 +1,20 @@
+# Twitter (X): 14
+# 总计: 14
+no_resolve: true
+domain_suffix_set:
+  - x.com
+  - twitter.com
+  - twimg.com
+  - t.co
+  - grok.com
+  - twvid.com
+  - video.twimg.com
+  - abs.twimg.com
+asn_set:
+  - "13414"
+  - "35995"
+ip_cidr_set:
+  - 104.244.42.0/21
+  - 192.133.76.0/22
+  - 199.16.156.0/22
+  - 199.59.148.0/22
