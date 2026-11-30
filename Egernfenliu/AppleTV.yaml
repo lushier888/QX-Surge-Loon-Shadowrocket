@@ -1,0 +1,13 @@
+# Apple TV: 8
+# 总计: 8
+no_resolve: true
+domain_keyword_set:
+  - itunes.apple.com
+domain_suffix_set:
+  - tv.apple.com
+  - tv.applemusic.com
+  - aaplimg.com
+  - apple-mapkit.com
+  - hls.itunes.apple.com
+  - hls-amt.itunes.apple.com
+  - play-edge.apple.com
