@@ -1,0 +1,26 @@
+# YouTube: 19
+# 总计: 19
+no_resolve: true
+domain_set:
+  - youtubei.googleapis.com
+  - youtubeembeddedplayer.googleapis.com
+  - youtube-ui.l.google.com
+domain_keyword_set:
+  - youtube
+  - googlevideo
+  - -youtube-
+domain_suffix_set:
+  - youtube.com
+  - youtu.be
+  - yt.be
+  - googlevideo.com
+  - ytimg.com
+  - youtube-nocookie.com
+  - youtubeeducation.com
+  - withyoutube.com
+  - ytimg.l.google.com
+  - ggpht.com
+asn_set:
+  - "19527"
+  - "36040"
+  - "43515"
