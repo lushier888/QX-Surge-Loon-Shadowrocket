@@ -1,0 +1,19 @@
+# Discord: 15
+# 总计: 15
+no_resolve: true
+domain_suffix_set:
+  - discord.com
+  - discordapp.com
+  - discordapp.net
+  - discord.gg
+  - discord.media
+  - discord.design
+  - discordstatus.com
+  - discordcdn.com
+  - discordmerch.com
+  - discordpartygames.com
+  - discord-activities.com
+  - discord-attachments-uploads-prd.s3.amazonaws.com
+  - dis.gd
+  - discord.co
+  - discord.v-gg
