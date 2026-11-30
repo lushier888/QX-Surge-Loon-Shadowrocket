@@ -1,20 +1,23 @@
-# AI 合集
+# Google-Gemini: 20
+# OpenAI: 14
+# Claude: 5
+# Microsoft-Copilot: 18
+# 总计: 57
+no_resolve: true
 domain_set:
-  # Google-Gemini
   - bard.google.com
   - gemini.google.com
   - aistudio.google.com
   - ai.google.dev
   - notebooklm.google.com
   - notebooklm.google
-
-  # Microsoft-Copilot
   - chat.bing.com
   - edgeservices.bing.com
   - api.bing.microsoft.com
-
+domain_keyword_set:
+  - gemini
+  - generativeai
 domain_suffix_set:
-  # Google-Gemini
   - googleapis.com
   - generativeai.google
   - deepmind.google
@@ -27,8 +30,6 @@ domain_suffix_set:
   - waa-pa.googleapis.com
   - alkalinetoolkit-pa.googleapis.com
   - ai.google
-
-  # OpenAI
   - openai.com
   - chatgpt.com
   - oaistatic.com
@@ -43,15 +44,11 @@ domain_suffix_set:
   - intercomcdn.com
   - featuregates.org
   - stripe.com
-
-  # Claude
   - claude.ai
   - anthropic.com
   - anthropic.cn
   - claudeusercontent.com
   - claude-files.com
-
-  # Microsoft-Copilot
   - copilot.microsoft.com
   - bingimages.microsoft.com
   - ai.microsoft.com
@@ -67,8 +64,3 @@ domain_suffix_set:
   - edgeservices.bing.com.edgekey.net
   - skype.com
   - skypeassets.com
-
-domain_keyword_set:
-  # Google-Gemini
-  - gemini
-  - generativeai
