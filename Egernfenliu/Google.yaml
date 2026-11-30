@@ -1,0 +1,30 @@
+# Google: 26
+# 总计: 26
+no_resolve: true
+domain_suffix_set:
+  - google.com
+  - gstatic.com
+  - googleusercontent.com
+  - googleusercontent.cn
+  - ggpht.com
+  - recaptcha.net
+  - recaptcha-cn.net
+  - chrome.com
+  - googledrive.com
+  - firebaseio.com
+  - firebaseapi.com
+  - googlezip.net
+  - googlesyndication.com
+  - doubleclick.net
+  - google-analytics.com
+  - google-analytics-cn.com
+  - googletagmanager.com
+  - googleoptimize.com
+  - app-measurement.com
+  - gvt0.com
+  - gvt1.com
+  - gvt2.com
+  - gvt3.com
+  - 1e100.net
+  - g.co
+  - withgoogle.com
