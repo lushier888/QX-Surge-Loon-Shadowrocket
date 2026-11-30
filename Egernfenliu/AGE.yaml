@@ -1,16 +1,16 @@
-# AGE动漫：10
+# AGE动漫: 10
+# 总计: 10
+no_resolve: true
 domain_set:
   - h5.agespav2-03.com
   - api.agedm.io
   - ageapi.omwjhz.com
-
+domain_keyword_set:
+  - agedm
+  - agespav2
 domain_suffix_set:
   - agedm.io
   - age.tv
   - agefans.com
   - agedm.com
   - agedm.org
-
-domain_keyword_set:
-  - agedm
-  - agespav2
