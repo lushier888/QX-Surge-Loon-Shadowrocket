@@ -1,0 +1,12 @@
+# Grok: 6
+# 总计: 6
+no_resolve: true
+domain_set:
+  - api.grok.com
+  - assets.grok.com
+domain_keyword_set:
+  - grok-api
+domain_suffix_set:
+  - grok.com
+  - x-ai.com
+  - xai.com
