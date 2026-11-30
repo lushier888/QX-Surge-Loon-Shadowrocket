@@ -1,0 +1,14 @@
+# DeepSeek: 8
+# 总计: 8
+no_resolve: true
+domain_set:
+  - chat.gecko-pas.com
+domain_keyword_set:
+  - deepseek
+domain_suffix_set:
+  - deepseek.com
+  - deepseek.ai
+  - deepseek-static.com
+  - bytegecko.com
+  - volces.com
+  - volcengine.com
