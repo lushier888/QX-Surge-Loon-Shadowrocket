@@ -1,13 +1,15 @@
+# TVB Anywhere: 10
+# 总计: 10
 no_resolve: true
 domain_keyword_set:
-- tvbanywhere
-- mytvsuper
+  - tvbanywhere
+  - mytvsuper
 domain_suffix_set:
-- tvbanywhere.com
-- tvbanywherena.com
-- tvbusa.com
-- tvb.com
-- mytvsuper.com
-- tvbaw.com
-- brightcove.com
-- cdn77.org
+  - tvbanywhere.com
+  - tvbanywherena.com
+  - tvbusa.com
+  - tvb.com
+  - mytvsuper.com
+  - tvbaw.com
+  - brightcove.com
+  - cdn77.org
