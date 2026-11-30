@@ -1,0 +1,16 @@
+# GitHub: 12
+# 总计: 12
+no_resolve: true
+domain_suffix_set:
+  - github.com
+  - github.io
+  - githubassets.com
+  - githubusercontent.com
+  - githubapp.com
+  - githubcopilot.com
+  - githubcopilotusercontent.com
+  - actions.githubusercontent.com
+  - actionsusercontent.com
+  - ghcr.io
+  - pkg.github.com
+  - git.io
