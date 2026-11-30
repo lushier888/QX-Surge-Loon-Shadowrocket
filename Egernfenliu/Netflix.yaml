@@ -1,0 +1,17 @@
+# Netflix: 13
+# 总计: 13
+no_resolve: true
+domain_suffix_set:
+  - netflix.com
+  - netflix.net
+  - nflxext.com
+  - nflximg.com
+  - nflximg.net
+  - nflxvideo.net
+  - nflxso.net
+  - netflixdnstest0.com
+  - netflixdnstest1.com
+  - netflixdnstest2.com
+  - netflixdnstest3.com
+  - netflixdnstest4.com
+  - netflixdnstest5.com
