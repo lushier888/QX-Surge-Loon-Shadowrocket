@@ -1,0 +1,20 @@
+# Spotify: 15
+# 总计: 15
+no_resolve: true
+domain_keyword_set:
+  - spotify
+  - audio-ak-spotify
+  - heads-ak-spotify
+domain_suffix_set:
+  - spotify.com
+  - scdn.co
+  - spoti.fi
+  - spotifycdn.com
+  - spotifycdn.net
+  - pscdn.co
+  - spotify.link
+  - spotifycodes.com
+  - spotify-everywhere.com
+  - byspotify.com
+  - lifeatspotify.com
+  - spotify.map.fastly.net
