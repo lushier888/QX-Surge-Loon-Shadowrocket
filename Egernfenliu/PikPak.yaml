@@ -1,0 +1,13 @@
+# PikPak: 8
+# 总计: 8
+no_resolve: true
+domain_set:
+  - user-api-sea.onethingccs.com
+domain_suffix_set:
+  - mypikpak.com
+  - pikpak.cloud
+  - pikpak.me
+  - p-cdn.com
+  - stripe.com
+  - hcaptcha.com
+  - onesignal.com
