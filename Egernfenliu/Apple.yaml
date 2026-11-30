@@ -1,0 +1,27 @@
+# Apple: 20
+# 总计: 20
+no_resolve: true
+domain_set:
+  - itunes.apple.com
+domain_suffix_set:
+  - apple.com
+  - apple.cn
+  - apple.com.cn
+  - icloud.com
+  - icloud.cn
+  - icloud-content.com
+  - icloud-content.com.cn
+  - apple-cloudkit.com
+  - cdn-apple.com
+  - aaplimg.com
+  - appleimg.com
+  - mzstatic.com
+  - me.com
+  - apple-dns.net
+  - appstore.com
+  - appsto.re
+  - swift.org
+ip_cidr_set:
+  - 17.0.0.0/8
+ip_cidr6_set:
+  - "2620:149::/32"
