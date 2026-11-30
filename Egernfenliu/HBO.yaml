@@ -1,0 +1,17 @@
+# HBO: 12
+# 总计: 12
+no_resolve: true
+domain_set:
+  - beam-images.warnermediacdn.com
+domain_suffix_set:
+  - max.com
+  - hbomax.com
+  - hbogo.com
+  - hbo.com
+  - hbomaxcdn.com
+  - hboasia.com
+  - hbogoasia.com
+  - hbogoasia.hk
+  - discomax.com
+  - wbd.com
+  - execute-api.us-east-1.amazonaws.com
