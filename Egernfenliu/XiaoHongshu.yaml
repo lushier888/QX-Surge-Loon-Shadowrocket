@@ -1,0 +1,17 @@
+# Xiaohongshu: 12
+# 总计: 12
+no_resolve: true
+domain_set:
+  - edith.xiaohongshu.com
+  - fp.xiaohongshu.com
+  - sec.xiaohongshu.com
+  - gslb.xiaohongshu.com
+  - crash.xiaohongshu.com
+  - spider-tracker.xiaohongshu.com
+domain_suffix_set:
+  - xiaohongshu.com
+  - xhscdn.com
+  - xhslink.com
+  - xhs.cn
+  - rednote.com
+  - rednote.com.cn
