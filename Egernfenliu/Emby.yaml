@@ -1,0 +1,10 @@
+# Emby: 5
+# 总计: 5
+no_resolve: true
+domain_keyword_set:
+  - enby
+domain_suffix_set:
+  - enby.tv
+  - enby.it
+  - enby.im
+  - cloudfisher.cc
