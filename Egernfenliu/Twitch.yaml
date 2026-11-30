@@ -1,0 +1,17 @@
+# Twitch: 12
+# 总计: 12
+no_resolve: true
+domain_keyword_set:
+  - twitch
+  - ttvnw
+  - jtvnw
+domain_suffix_set:
+  - twitch.tv
+  - ttvnw.net
+  - jtvnw.net
+  - twitchcdn.net
+  - twitchthumbs.com
+  - twitchsvc.net
+  - ext-twitch.tv
+  - baron.twitch.tv
+  - chatterino.com
