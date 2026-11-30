@@ -1,0 +1,14 @@
+# Speedtest: 9
+# 总计: 9
+no_resolve: true
+domain_keyword_set:
+  - speedtest
+  - ookla
+domain_suffix_set:
+  - speedtest.net
+  - ooklaserver.net
+  - ookla.com
+  - speedtestcustom.com
+  - downdetector.com
+  - downdetector.com.br
+  - downdetector.co.uk
