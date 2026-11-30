@@ -1,0 +1,17 @@
+# Pixiv: 12
+# 总计: 12
+no_resolve: true
+domain_keyword_set:
+  - pixiv
+  - pximg
+domain_suffix_set:
+  - pixiv.net
+  - pixiv.me
+  - pximg.net
+  - pixiv.org
+  - pixiv.co.jp
+  - pixiv.net.co
+  - fanbox.cc
+  - booth.pm
+  - comic-art.com
+  - sketch.pixiv.net
