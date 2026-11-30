@@ -1,0 +1,15 @@
+# Bilibili: 11
+# 总计: 11
+no_resolve: true
+domain_suffix_set:
+  - bilibili.com
+  - bilibili.tv
+  - biliapi.com
+  - biliapi.net
+  - bilivideo.com
+  - hdslb.com
+  - biliimg.com
+  - bilivideo.cn
+  - bilibiligame.net
+  - akamaized.net
+  - ourvideo.com
