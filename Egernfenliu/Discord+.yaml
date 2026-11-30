@@ -1,0 +1,21 @@
+# Disney+: 16
+# 总计: 16
+no_resolve: true
+domain_set:
+  - js-agent.newrelic.com
+  - disney.connections.mparticle.com
+  - disney-plus.enonic.cloud
+  - watson.telemetry.disney.com
+  - adobedtm.com
+domain_suffix_set:
+  - disneyplus.com
+  - disney-plus.net
+  - disneymedia.com
+  - dssott.com
+  - bamgrid.com
+  - disney.com
+  - disneyplus.co
+  - disney-portal.my.oneid.digicert.com
+  - disneystreaming.com
+  - cdn.registerdisney.go.com
+  - execute-api.us-east-1.amazonaws.com
