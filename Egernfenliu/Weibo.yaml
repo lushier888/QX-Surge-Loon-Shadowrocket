@@ -1,0 +1,21 @@
+# Weibo: 15
+# 总计: 15
+no_resolve: true
+domain_keyword_set:
+  - weibo
+  - sinaimg
+domain_suffix_set:
+  - weibo.cn
+  - weibo.com
+  - weibocdn.com
+  - weibocdn.cn
+  - sinaimg.cn
+  - sinajs.cn
+  - sina.com.cn
+  - sina.cn
+  - sina.com
+  - sinacn.com
+  - miaopai.com
+  - xiaokaxiu.com
+asn_set:
+  - "23724"
