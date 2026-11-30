@@ -1,0 +1,16 @@
+# Reddit: 11
+# 总计: 11
+no_resolve: true
+domain_keyword_set:
+  - reddit
+  - redditmedia
+domain_suffix_set:
+  - reddit.com
+  - redditmedia.com
+  - redditstatic.com
+  - redd.it
+  - redditmail.com
+  - reddithelp.com
+  - redditstatus.com
+  - redditinc.com
+  - out.reddit.com
