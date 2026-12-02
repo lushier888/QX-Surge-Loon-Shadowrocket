@@ -1,0 +1,30 @@
+# Douyin: 25
+# 总计: 25
+no_resolve: true
+domain_set:
+  - api.amemv.com
+  - api3-normal-c-lq.amemv.com
+  - api5-normal-c-lq.amemv.com
+  - aweme.snssdk.com
+  - frontier-aweme.snssdk.com
+  - security.snssdk.com
+  - v.douyin.com
+  - www.douyin.com
+domain_suffix_set:
+  - amemv.com
+  - bytedns.net
+  - bytednsdoc.com
+  - bytegecko.com
+  - bytegoofy.com
+  - byteimg.com
+  - bytemastatic.com
+  - bytetos.com
+  - bytevcloud.com
+  - douyin.com
+  - douyincdn.com
+  - douyinliving.com
+  - douyinpic.com
+  - douyinstatic.com
+  - douyinvod.com
+  - iesdouyin.com
+  - pstatp.com
