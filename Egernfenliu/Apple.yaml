@@ -1,8 +1,13 @@
-# Apple: 20
-# 总计: 20
+# Apple: 26
+# 总计: 26
 no_resolve: true
 domain_set:
   - itunes.apple.com
+  - mesu.apple.com
+  - gdmf.apple.com
+  - updates-http.cdn-apple.com
+  - updates.cdn-apple.com
+  - appldnld.apple.com
 domain_suffix_set:
   - apple.com
   - apple.cn
