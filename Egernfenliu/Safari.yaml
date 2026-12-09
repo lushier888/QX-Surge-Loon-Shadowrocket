@@ -1,0 +1,14 @@
+# Safari: 9
+# 总计: 9
+no_resolve: true
+domain_set:
+  - proxy.safebrowsing.apple
+  - safebrowsing.googleapis.com
+  - api.smoot.apple.com
+  - api.smoot.apple.cn
+  - mask.icloud.com
+  - mask-h2.icloud.com
+  - mask-api.icloud.com
+domain_suffix_set:
+  - safebrowsing.apple
+  - smoot.apple.com
