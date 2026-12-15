@@ -1,0 +1,16 @@
+# Qwen: 10
+# 总计: 10
+no_resolve: true
+domain_set:
+  - dashscope.aliyuncs.com
+  - bailian.console.aliyun.com
+domain_keyword_set:
+  - qianwen
+  - tongyi
+  - dashscope
+domain_suffix_set:
+  - qianwen.com
+  - tongyi.com
+  - aliyun.com
+  - aliyuncs.com
+  - alicdn.com
