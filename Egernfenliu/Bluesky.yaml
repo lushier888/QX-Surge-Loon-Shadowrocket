@@ -1,0 +1,11 @@
+# Bluesky: 7
+# 总计: 7
+no_resolve: true
+domain_suffix_set:
+  - bsky.app
+  - bsky.social
+  - bsky.network
+  - bsky.link
+  - bsky.team
+  - atproto.com
+  - blueskyweb.xyz
