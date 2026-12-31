@@ -2,7 +2,8 @@
 # OpenAI: 14
 # Claude: 5
 # Microsoft-Copilot: 18
-# 总计: 57
+# Muse: 5
+# 总计: 62
 no_resolve: true
 domain_set:
   - bard.google.com
@@ -14,6 +15,8 @@ domain_set:
   - chat.bing.com
   - edgeservices.bing.com
   - api.bing.microsoft.com
+  - api.muse.ai
+  - cdn.muse.ai
 domain_keyword_set:
   - gemini
   - generativeai
@@ -64,3 +67,6 @@ domain_suffix_set:
   - edgeservices.bing.com.edgekey.net
   - skype.com
   - skypeassets.com
+  - muse.ai
+  - museai.com
+  - museapp.com
